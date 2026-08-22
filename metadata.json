@@ -1,0 +1,6 @@
+{
+  "name": "POS & Inventario Minimarket",
+  "description": "Sistema de Punto de Venta (POS) e inventario para almacenes y minimarkets con soporte para lector de código de barras USB.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
